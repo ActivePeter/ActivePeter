@@ -15,14 +15,14 @@ Care about: [Efficiency Improvement、Automation、Standardization、Performance
 
 - **2026**: [ChatSheet](https://x-vibe.cn/chat-sheet)  
   AI spreadsheet analyst: natural language → pandas → isolated sandbox → versioned sheet + charts. Rust · axum · Polars · PostgreSQL.  
-  <img src="./assets/chatsheet-hero.jpg" width="600" alt="ChatSheet"/>
+  <img src="./assets/chatsheet-hero.jpg" width="300" alt="ChatSheet"/>
 
 
 ### Infrastructure and Distributed Systems
 - **2026**: [Fluxon](https://github.com/Tele-AI/Fluxon)   
   An AI-native distributed data plane built in Rust that supports high performance RPC, KV Cache, Message Queue, and File & Object Acceleration.
   
-  <img src="https://github.com/Tele-AI/Fluxon/raw/main/pics/post_en.png" width="600" alt="VoxelFrame_UE4 Screenshot"/>  
+  <img src="https://github.com/Tele-AI/Fluxon/raw/main/pics/post_en.png" width="300" alt="VoxelFrame_UE4 Screenshot"/>  
 
 - **2026**: [vibe_vscode](https://github.com/ActivePeter/vibe-vscode)    
   A custom VS Code distribution engineered for seamless vibe coding across projects and devices.
