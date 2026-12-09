@@ -10,6 +10,7 @@ Care about: [Efficiency Improvement、Automation、Standardization、Performance
 
 - Working at Goodput AI, focusing on KVCache \ Inference \ MaaS.
 - Looking for collaborators who are passionate about large scale inference optimization and distributed systems.
+- Latest: We've hit 21,000,000 TPM on GLM-5.3 with a single China-made AI supernode.
 
 ## Projects
 
